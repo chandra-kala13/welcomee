@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My GitHub Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #output {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="showDetails()">Show Details</button>
+
+    <div id="output"></div>
+
+    <script>
+        function showDetails() {
+            document.getElementById("output").innerHTML =
+                "Name: Chandrakala R<br>Company: IMTDA Infotech Private Limited";
+        }
+    </script>
+
+</body>
+</html>
